@@ -118,7 +118,7 @@ export default function SurveyPage() {
         {step === 8 && (
           <section className="space-y-4">
             <p className="font-serif text-3xl text-plum">Thank you, {name.trim() || "Queen"}.</p>
-            <p className="text-lg leading-relaxed">It's in. See you Monday. 👑 Juls</p>
+            <p className="text-lg leading-relaxed">It's in. 👑 Juls</p>
           </section>
         )}
       </div>
